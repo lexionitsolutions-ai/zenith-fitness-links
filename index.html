@@ -12,11 +12,11 @@
   color: #f8f4eb;
 }
 * { box-sizing: border-box; }
-body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at top, #1c2f4e, #081222 68%); }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at top, #1b3152, #081222 70%); border-top: 3px solid #bd9851; }
 main { max-width: 43rem; margin: auto; padding: clamp(2rem, 8vw, 4.75rem) clamp(1rem, 5vw, 2rem); }
 header { text-align: center; margin-bottom: clamp(1.75rem, 6vw, 3rem); }
 h1 { margin: 0; line-height: .88; font-size: clamp(2.9rem, 12vw, 5.25rem); font-weight: 900; font-style: italic; letter-spacing: -.07em; color: #edcd87; }
-h1 span { display: block; margin-top: .65em; padding-left: .42em; font-size: .28em; font-style: normal; letter-spacing: .42em; }
+.zenith-logo { display: block; width: clamp(9rem, 40vw, 13rem); height: auto; margin: 0 auto; } header::after { content: ""; display: block; width: 5rem; height: 1px; background: linear-gradient(90deg, transparent, #e7c579, transparent); margin: 1.1rem auto 0; } h1 span { display: block; margin-top: .65em; padding-left: .42em; font-size: .28em; font-style: normal; letter-spacing: .42em; }
 header p { margin: 1.1rem 0 0; color: #c7d1e1; font-size: .9rem; }
 nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.65rem, 3vw, 1.1rem); }
 a {
@@ -40,7 +40,7 @@ small { color: #cbd6e6; font-size: .875rem; }
 <body>
 <main>
 <header>
-<h1>ZENITH <span>FITNESS</span></h1>
+<h1><img class="zenith-logo" src="Logo1%20%281%29.png" width="457" height="415" alt="Zenith Fitness"></h1>
 <p>Kolhapur</p>
 </header>
 <nav aria-label="Zenith Fitness links">
@@ -64,3 +64,5 @@ small { color: #cbd6e6; font-size: .875rem; }
 </main>
 </body>
 </html>
+
+
